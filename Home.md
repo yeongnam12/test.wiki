@@ -1,1 +1,3 @@
-Welcome to the test wiki!
+<div style="width:100%; backgound:#cccccc;">
+ asdfasdf 
+</div>
