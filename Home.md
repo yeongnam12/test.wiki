@@ -1,3 +1,1 @@
-<div style="width:100%; background:#cccccc;">
- asdfasdf 
-</div>
+<a href="#">가나다라마바사</a>
