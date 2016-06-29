@@ -1,3 +1,3 @@
-<div style="width:100%; backgound:#cccccc;">
+<div style="width:100%; background:#cccccc;">
  asdfasdf 
 </div>
