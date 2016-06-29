@@ -1,1 +1,1 @@
-<a href="#">가나다라마바사</a>
+<a href="http://yeongnam.iptime.org">home</a>
